@@ -1,0 +1,19 @@
+Customer-Churn-Prediction/
+│
+├── data/
+│   ├── telecom_churn.csv
+│
+├── notebooks/
+│   ├── churn_prediction.ipynb
+│
+├── src/
+│   ├── preprocessing.py
+│   ├── model.py
+│
+├── dashboard/
+│   ├── Customer_Churn_Dashboard.pbix
+├── requirements.txt
+│
+├── README.md
+│
+└── .gitignore
