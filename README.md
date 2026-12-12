@@ -26,6 +26,13 @@ This project analyzes customer behavior using historical telecom customer data t
 - SQL
 - Git & GitHub
 
+## 📂 Dataset
+
+**Customer Churn Analysis Dataset**
+
+Source: .\sqlexpress;db_Churn
+
+
 ## 📊 Dashboard
 https://onlinepgc-my.sharepoint.com/:u:/g/personal/isbicspm2583423_pgc_edu_pk/IQBsOLe-WZVjT7bQ9jmjZlxpAbtgXo790XmrR2k_qIcIP50?e=qYDQgn
 
